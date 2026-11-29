@@ -44,5 +44,4 @@
 
 ## 次にやること（候補）
 - 最初の記事 `src/content/log/hello.md` を本人の言葉で書き直し、`draft: false` にする
-- Cloudflare Web Analytics を設定する
 - 2本目の作品：小さな実用ツール
